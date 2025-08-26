@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+google-generativeai
+langchain-google-genai
+python-docx
+python-dotenv
